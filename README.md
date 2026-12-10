@@ -83,6 +83,9 @@ project/
 │   └── style.css
 ├── checkpoints/                    # Chỉ lưu cục bộ (local only)
 │   └── student_model_state_dict_finetune.pth
+├── training/                       # Notebook huấn luyện & đánh giá mô hình trên Kaggle
+│   ├── README.md
+│   └── notebooks/
 ├── Deep-Live-Cam/                  # Git submodule
 ├── requirements.txt
 ├── Dockerfile
@@ -483,3 +486,7 @@ Docker không bắt buộc cho phát triển cục bộ. Giao diện desktop c�
 - Hệ thống hiện tại **chưa** bao gồm: theo dõi khuôn mặt (face tracking), gating theo góc quay đầu (head-pose), suy luận đa khuôn mặt, hiệu chỉnh xác suất đầy đủ, hay tinh chỉnh (fine-tuning) theo từng phương pháp thao túng cụ thể.
 
 Đây là các hạng mục phù hợp cho công việc trong tương lai và **không** làm thay đổi hợp đồng mô hình thời gian thực hiện tại.
+
+## 13. Huấn luyện & Đánh giá Mô hình
+
+Toàn bộ mã nguồn notebook huấn luyện Teacher (`EfficientNet-B0 + BiLSTM + Temporal Attention`), chưng cất tri thức sang Student (`MobileNetV3-Small + GRU`), đánh giá cross-manipulation và fine-tune bản triển khai S0-V21 được lưu tại thư mục [`training/`](training/README.md).
